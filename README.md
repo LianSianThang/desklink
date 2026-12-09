@@ -377,7 +377,7 @@ docs/API-LESSONS.md  Guided API tour and protocol notes
 | Emulator cannot reach the relay | Use `http://10.0.2.2:<port>`; `10.0.2.2` is the host machine's loopback from the Android emulator. |
 | Real phone cannot reach the relay | Use the PC's LAN IP (not `localhost`), allow the port in Windows Firewall, and make sure both devices are on the same network. For the internet, use HTTPS. |
 | Stream connects but stays black | The helper must be able to capture the desktop. Rebuild with `npm run build:pc`, and check the PC log for capture errors. |
-| Touch lands in the wrong place | Tap **Quality → Fit** (or the reset view action in the help sheet) to clear zoom/pan, then tap again. |
+| Touch lands in the wrong place | Open **Gestures & help** and choose **Reset view** to clear zoom/pan, then tap again. |
 | Text does not reach the PC | Open **Keys**, tap the text field, type, then **Send text**. Confirm the PC window you want has focus. |
 | Session ends after the phone sleeps | Reconnect within `CLIENT_GRACE_MS` (60 s by default), or request a new session. |
 | SmartScreen blocks the PC app | The release executable is unsigned; use **More info → Run anyway** after verifying where it came from. |
