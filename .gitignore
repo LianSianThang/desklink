@@ -1,0 +1,11 @@
+node_modules/
+data/
+agent/config.json
+agent/bin/
+pc-app/bin/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.log
+.DS_Store
